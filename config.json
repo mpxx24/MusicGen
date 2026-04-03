@@ -1,0 +1,9 @@
+{
+  "youtube_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "start": "0:00",
+  "end": "0:30",
+  "prompt": "upbeat electronic, synth, drums",
+  "duration_seconds": 30,
+  "output_file": "output.wav",
+  "model": "facebook/musicgen-melody"
+}
